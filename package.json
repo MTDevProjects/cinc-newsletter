@@ -1,0 +1,24 @@
+{
+  "name": "cinc-newsletter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "mjml newsletter.mjml -o newsletter.html",
+    "watch": "mjml --watch newsletter.mjml -o newsletter.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MTDevProjects/cinc-newsletter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MTDevProjects/cinc-newsletter/issues"
+  },
+  "homepage": "https://github.com/MTDevProjects/cinc-newsletter#readme",
+  "devDependencies": {
+    "mjml": "^5.4.1"
+  }
+}
