@@ -4,12 +4,41 @@
       <mj-all font-family="Montserrat, Arial, sans-serif" />
     </mj-attributes>
     <mj-font name="Montserrat" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" />
+    <mj-style>
+  a {
+    color: #0071b4 !important;
+    text-decoration: underline;
+  }
+       @media only screen and (max-width: 480px) {
+    .mobile-gap {
+      padding-bottom: 15px !important;
+    }
+      .mobile-no-padding {
+      padding-left: 0px !important;
+      padding-right: 0px !important;
+    }
+      .width-image-eventos{
+      min-width: 100% !important;
+      }
+      }
+       .split-bg {
+    background: linear-gradient(
+      to bottom,
+      #ffffff 0%,
+      #ffffff 55%,
+      rgba(76, 167, 219, 0.15) 55%,
+       rgba(76, 167, 219, 0.15) 100%
+    ) !important;
+  }
+</mj-style>
+   
   </mj-head>
+ 
 
-  <mj-body background-color="#f5f5f5">
+  <mj-body background-color="#fff">
 
     <!-- ================= HERO ================= -->
-    <mj-section background-url="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/bdc1cf73-0e06-7108-cf12-60b5de255c5f.png" background-size="cover" background-repeat="no-repeat" padding="24px">
+    <mj-section background-url="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/dd0286d9-ca3c-1d55-2e36-8cca1f978caa.png" background-size="cover" background-repeat="no-repeat" padding="24px">
       <mj-column>
         <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/e93bf63b-e288-40ec-edd0-e8ddb97e1b78.png" width="153px" alt="Logo CINC" />
         <mj-text font-size="36px" font-weight="400" line-height="39px" color="#ffffff" align="center" padding="32px 0 16px 0">
@@ -24,268 +53,284 @@
     <mj-section background-color="#3c3c3b" padding="28px 2px">
       <mj-column>
         <mj-text font-size="14px" line-height="16px" color="#ffffff" align="center">
-          Con esta newsletter queremos acercarte las últimas novedades, proyectos y oportunidades que están transformando el ecosistema nuclear en Cantabria.
+         ¡Bienvenidos a nuestra última Newsletter de 2026! <br/>
+Aquí encontraréis las noticias más importantes en lo que llevamos del año.
         </mj-text>
       </mj-column>
     </mj-section>
 
-    <!-- ================= VIII EDICIÓN ================= -->
-    <mj-section background-color="#ffffff" padding="32px 0px 40px 0px">
-      <mj-column width="44%">
-        <mj-image padding="0px" src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/91e5bbc1-125a-2355-ec8d-4f8f2139efce.jpg" width="224px" />
-      </mj-column>
-      <mj-column>
-        <mj-text font-weight="800" font-size="20px" color="#000" line-height="18px" padding="10px">
-          VIII Edición del Encuentro con el Talento UC
-        </mj-text>
-        <mj-text font-size="16px" line-height="18px" color="#000" padding="7px">
-          El pasado 20 de marzo se celebró la Octava Edición de Encuentro con el Talento organizada por la ETS de Ingenieros Industriales y de Telecomunicación de la Universidad de Cantabria.<br/><br/>
-          El CINC estuvo presente en esta jornada, donde la Universidad de Cantabria nos dio la oportunidad de contar con un espacio para poder mostrar a los alumnos que pasaron por nuestro stand, en qué consiste el clúster y las empresas que lo componen.
-        </mj-text>
-      </mj-column>
-    </mj-section>
-
-    <mj-section background-color="#0071b3" padding="20px 20px">
-      <mj-column>
-        <mj-text align="center" color="#ffffff" font-weight="700" font-size="16px" line-height="18px">
-          ¡La captación de talento es uno de los pilares estratégicos de las empresas socias del CINC!
-        </mj-text>
-      </mj-column>
-    </mj-section>
-
-    <!-- ================= TALLER ================= -->
-    <mj-section background-color="#E4F2Fa" padding="20px">
-      <mj-column width="100%">
-        <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/b2d3ac16-7126-3be4-d627-832e5beefbca.jpg" width="565px" />
-      </mj-column>
-    </mj-section>
-
-    <mj-section background-color="#E4F2Fa" padding="20px">
-      <mj-column width="50%" vertical-align="middle">
-        <mj-text font-weight="800" font-size="20px" color="#000">Taller “Habla menos, vende más”</mj-text>
-        <mj-text font-size="16px" line-height="18px" color="#000">
-          El pasado 16 de abril, organizamos una formación muy especial de la mano de <a style="color:#000;" href="#">Mónica Bóbeda Allende</a>, quien impartió su taller <b>"Habla menos, vende más"</b> en las instalaciones del <a style="color:#000;" href="#">CIE Santander</a>.<br/><br/>
-          Una jornada muy dinámica en la que aprendimos a comunicar con más intención, más impacto... <b>y menos palabras</b>.
-        </mj-text>
-      </mj-column>
-      <mj-column vertical-align="middle"  background-color="#0071b3"  border-radius="14px" >
-        <mj-text padding="24px 40px" color="#fff" font-weight="700" font-size="16px" line-height="16px" align="center">
-          "El mensaje si breve, tres veces bueno"<br/><br/>
-          <span style="font-weight:400; font-style:italic; font-size:12px;">- El Show de la Palabra.</span>
-        </mj-text>
-      </mj-column>
-    </mj-section>
-
-    <!-- ================= ITER BUSINESS FORUM ================= -->
-    <mj-section background-color="#ffffff"  padding="32px 0px 40px 0px">
-      <mj-column width="45%">
-        <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/5ae900c4-bdf8-f8f7-ba32-9cb4b10f4c26.jpg" width="224px" />
-      </mj-column>
-      <mj-column>
-        <mj-text font-weight="800" font-size="20px" color="#000" line-height="18px">
-          ITER Business Forum-IBF/25
-        </mj-text>
-        <mj-text font-size="16px" line-height="18px" color="#000" padding="10px">
-          El CINC participó activamente en el ITER Business Forum celebrado en Marsella del 23 al 25 de abril, uno de los encuentros internacionales más importantes del sector de la fusión nuclear.<br/><br/>
-          Fue una excelente oportunidad para conectar con la industria global, además, el evento incluyó reuniones individuales B2B diseñadas para impulsar colaboraciones y alianzas. <b>La presencia del clúster subraya el dinamismo y el potencial de la industria nuclear en Cantabria</b>
-        </mj-text>
-      </mj-column>
-    </mj-section>
-
-    <mj-section background-color="#0071b3" padding="20px 0px">
-      <mj-column>
-        <mj-text align="center" color="#ffffff" font-weight="700" font-size="16px" line-height="18px">
-          ¡Seguimos impulsando el crecimiento y la innovación!
-        </mj-text>
-      </mj-column>
-    </mj-section>
-    <mj-section background-color="#ffffff">
-  <mj-column>
-    <mj-spacer height="20px" />
-  </mj-column>
-</mj-section>
-
-    
-
-    <!-- ================= PREMIO WOMEN ================= -->
-    <mj-section background-color="#d0d0d0" padding="0px">
-      <mj-column width="100%">
-        <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/839d6be2-895e-ba25-b327-27b5cef6896e.jpg" width="565px" />
-      </mj-column>
-    </mj-section>
-
-    <mj-section background-color="#d0d0d0" padding="0px">
-      <mj-column width="50%">
-        <mj-text font-weight="800" font-size="20px" color="#000">Premio Women in Nuclear (WiN) Spain 2025</mj-text>
-        <mj-text font-size="16px" line-height="18px" color="#000">
-          Nos complace compartir, que <b>María Vega, presidenta de nuestro clúster ha sido nominada a los Premios Women in Nuclear (WiN).</b><br/><br/>
-          Esta nominación es un reconocimiento más que merecido a su trayectoria.
-        </mj-text>
-      </mj-column>
-      <mj-column>
-        <mj-text font-size="16px" line-height="18px" color="#000">
-          El premio se entregará a la candidata más votada por soci@s WIN en la <b>Cena Oficial de la Reunión Anual de la Sociedad Nuclear Española el próximo 25 de septiembre de 2025.</b>
-        </mj-text>
-      </mj-column>
-    </mj-section>
-
-    <!-- ================= EVENTOS ================= -->
-    <mj-section background-color="#3c3c3b" padding="20px 0">
-  <mj-column>
-    <mj-text font-family="Montserrat, sans-serif" align="center" font-size="20px" font-weight="800" color="#ffffff" padding="0 0 20px">
-      PRÓXIMOS EVENTOS...
-    </mj-text>
-  </mj-column>
-</mj-section>
-
-<mj-section background-color="#3c3c3b" padding="0 12px">
- 
-  <!-- Evento 1 -->
-  <mj-column background-color="#ffffff" border-radius="10px" padding="0 8px" vertical-align="top" width="184px">
-    <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/2519d619-f385-9941-cae0-d36b127aab18.jpg" alt="Evento 1" width="159px" padding="20px 0" />
-    <mj-text font-size="14px" color="#3c3c3b" align="center" padding="0 0 10px">
-      El principal punto de encuentro para los profesionales del sector nuclear en España
-    </mj-text>
-    <mj-spacer height="28px" />
-    <mj-text font-size="14px" font-weight="600" color="#0071b4" align="center">Cáceres</mj-text>
-    <mj-text font-size="12px" font-weight="600" color="#0071b4" align="center">22-26 de septiembre 2025</mj-text>
-  </mj-column>
-  
-   <mj-column width="12px">
-    <mj-spacer></mj-spacer>
-  </mj-column>
+    <!-- ================= Lanzamiento win norte ================= -->
+   <mj-section padding="60px 20px" padding-bottom="0px" background-color="#ffffff">
+     <mj-column>
      
-  <!-- Evento 2 -->
-  <mj-column background-color="#ffffff" border-radius="10px" padding="0 8px" vertical-align="top" width="184px">
-    <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/34ea20b5-50b9-99f5-7c07-6daafdd3f17a.jpg" alt="Evento 2" width="165px" padding="20px 0" />
-    <mj-text font-size="14px" color="#3c3c3b" align="center" padding="0 0 40px">
-      La principal exposición nuclear civil del mundo
-    </mj-text>
-    <mj-text font-size="14px" font-weight="600" color="#0071b4" align="center">París</mj-text>
-    <mj-text font-size="12px" font-weight="600" color="#0071b4" align="center">4-6 de noviembre 2025</mj-text>
-  </mj-column>
+     <mj-text font-weight="800" font-size="18px" color="#000" line-height="18px" padding="0px" align="left">
+       Lanzamiento WIN Norte <br></br>
+        </mj-text>
+        <mj-text font-size="14px" line-height="18px" color="#000" padding="0px">
+          El pasado 29 de enero, desde el Clúster de la Industria Nuclear de Cantabria tuvimos el placer de apoyar el lanzamiento oficial de Women in Nuclear (WiN) Norte. El evento superó todas las expectativas,<b> reuniendo a más de 70 personas en un ambiente donde la energía, la ciencia y el buen humor fueron protagonistas.</b>
+ <br></br>
+ <b>Amparo Soler</b> (Presidenta de WiN Spain) y <b>Emma Merino</b>presentaron los objetivos y la visión de la asociación. WiN impulsa la visibilidad, el liderazgo y la participación activa de las mujeres en el sector nuclear. Una comunidad abierta a mujeres y hombres que quieren contribuir a un sector más fuerte, moderno y atractivo.
+<br></br>
+          El encuentro contó también con la creatividad del grupo ConcienciaT y la colaboración de la Universidad de Cantabria, claves para generar un ambiente dinámico y cercano, demostrando que la ciencia y el arte pueden ir de la mano.<br></br>
+Además, fue un auténtico privilegio contar con <b> María Vega</b>, Presidenta del CINC y reciente Premio WiN Spain 2025, quien participó en la entrega de galardones. El acto se cerró con la intervención de <b> Mar Marcos</b>, Vicerrectora de Coordinación y Comunicación de la UC.
+        </mj-text>
+       </mj-column>
+     </mj-section> 
+     <mj-section  css-class="split-bg" padding-bottom="0px">
+        <mj-column width="100%"   >
+         <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/738f4998-e431-1e46-16c8-34460a46440d.png" width="564px" padding="0px"/>
+            <mj-text align="center" color="#0071b3" font-weight="700" font-size="18px" line-height="29px">
+               
+          Una tarde estupenda, con ciencia, networking
+y una energía increíble.<br/><br/>
+   </mj-text>             
+   </mj-column>
+     </mj-section>
+   
+   
+    
+    <!-- ================= 25 aniversario centro tecnológico ================= -->
+    <mj-section background-color="#fff" padding="50px 40px">
+      <mj-column>
+       <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/d9a2e666-d258-a21d-b9b5-41b36f95baa3.png" width="391px" padding-bottom="60px"/>
+        <mj-text align="center" color="#000" font-weight="700" font-size="18px" line-height="29px" css-class="mobile-no-padding">
+          El Centro Tecnológico CTC, asociado del CINC, celebró en febrero el acto central de su 25º aniversario, en el que demostró ser una pieza clave en innovación y desarrollo tecnológico industrial.
+        </mj-text>
+       
+           <mj-text align="center" color="#000" font-weight="700" font-size="18px" line-height="10px">
+             _____________
+        </mj-text>
+      
+        
+       </mj-column>
+       </mj-section>
+    
+      <!-- ================= 9 edición encuentro Cantabria ================= -->
+   <mj-section padding="40px 20px" padding-bottom="10px" background-color="#fff">
+     <mj-column width=50%>
+        <mj-text font-weight="800" font-size="20px" color="#000" line-height="20px" padding="0px" align="left">
+          Novena Edición del Encuentro con el Talento de la Universidad de Cantabria <br> </br>
+        </mj-text>
+        <mj-text font-size="16px" line-height="18px" color="#000" padding="0px">
+          La Escuela Técnica Superior de Ingenieros Industriales y de Telecomunicación acogió el pasado 19 de marzo la NOVENA Edición del Encuentro con el Talento de la UC, una jornada orientada a conectar estudiantes, titulados, profesores y equipos de investigación con empresas relacionadas con los estudios impartidos en la Escuela.
+        </mj-text>
+     </mj-column>
+      <mj-column width=50%>
+        <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/0a88eb5d-df89-ad04-b557-117f69fd9422.png">
+        </mj-image>    
+     </mj-column>
+     <mj-column width="100%" padding-top="20px">
+        <mj-text font-size="16px" line-height="18px" color="#000" padding="0px" align="left">
+        Un año más, el CINC contó con un espacio propio en el que dio a conocer la actividad del clúster y las empresas que lo integran. Los alumnos pudieron recabar los contactos de nuestros socios con el fin de recibir información sobre su actividad o explorar la posibilidad de realizar prácticas.<br></br>
+        </mj-text>
+     </mj-column>
+    
+   </mj-section> 
+    
+   <mj-section>
+      <mj-column width="100%" background-color=" rgba(76, 167, 219, 0.15)" padding="20px 0" >
+         <mj-text align="center" color="#0071b3" font-weight="700" font-size="16px" line-height="100%">
+               
+         Siempre es un placer participar en este tipo de<br> iniciativas y conectar con jóvenes talentos.</br>
+   </mj-text>       
+     </mj-column>
+    </mj-section> 
   
-   <mj-column width="12px">
-    <mj-spacer></mj-spacer>
-  </mj-column>
+     <!-- ================= Gimnasio de la oratoria================= -->
+    <mj-section padding="20px 20px">
+      <mj-column width="100%">
+        <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/e66e4866-c060-1bbf-6b40-11d150bd8f63.png" padding="0">
+        </mj-image>
+          <mj-text font-weight="800" font-size="20px" color="#000" line-height="20px" padding="0px" align="left">
+       <br> </br>  El Gimnasio de la Oratoria <br> </br>
+        </mj-text>
+        <mj-text font-size="16px" line-height="18px" color="#000" padding="0px">
+         En el Clúster de la Industria Nuclear de Cantabria <b>seguimos apostando por el desarrollo de habilidades clave para nuestros profesionales.</b><br></br>
+
+Para ello, hemos vuelto a contar con la colaboración de Mónica Bóbeda Allende, creadora de “El Show de la Palabra”, en una sesión formativa centrada en la comunicación y en la oratoria.<br></br>
+
+Durante el taller, celebrado el pasado viernes 8 de mayo, los participantes trabajaron herramientas para gestionar el miedo escénico, estructurar discursos informativos, persuasivos y motivadores, y mejorar su capacidad de comunicación a través de ejercicios prácticos de improvisación.<br></br>
+
+La jornada destacó por su carácter dinámico y participativo, permitiendo a los asistentes desarrollar habilidades para comunicar con mayor seguridad, intención, impacto y precisión.
+        </mj-text>
+        <mj-text>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    
+     <mj-section>
+      <mj-column width="100%" background-color="#0071b3" >
+         <mj-text align="center" color="#ffffff" font-weight="700" font-size="16px" line-height="18px">
+               
+        Desde el CINC queremos agradecer a Mónica su cercanía, energía y profesionalidad, así como la implicación y entusiasmo de todos los participantes durante la sesión.
+   </mj-text>       
+     </mj-column>
+    </mj-section> 
+    
+       <!-- ================= 10 Aniversrio CINC================= -->
+    <mj-section padding="40px 20px" padding-bottom="0px">
+      <mj-column width="100%">
+        <mj-text font-weight="800" font-size="22px" color="#000" line-height="100%" padding="0px" align="left">
+       <br> </br>  10º Aniversario CINC <br> </br>
+        </mj-text>
+      </mj-column>
+     <mj-column width="40%">
+       <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/8b53b3e4-2b20-a11e-77d3-f41a8414c0be.png" width="233px" padding="0">
+       </mj-image>
+      </mj-column> 
+        <mj-column width="60%">
+            <mj-text align="left" color="#000000" font-weight="400" font-size="16px" line-height="18px" padding-right="0px" css-class="mobile-no-padding">
+               
+ El Clúster de la Industria Nuclear de Cantabria celebró el pasado 4 de junio su 10º Aniversario con una jornada muy especial que tuvo lugar en el Gran Casino del Sardinero. 
+
+Un evento marcado por el encuentro, la colaboración y el reconocimiento a todas las personas que forman parte de esta trayectoria.
+
+Empresas, instituciones, profesionales y representantes del sector se reunieron para compartir experiencias, recordar el camino recorrido y seguir mirando juntos hacia el futuro de la industria nuclear en Cantabria.
+   </mj-text>      
+      </mj-column> 
+        <mj-column width="100%">
+            <mj-text align="left" color="#000000" font-weight="400" font-size="16px" line-height="18px" padding-left="0px"  padding-right="0px">
+ La sesión de apertura contó con la participación de la Presidenta del CINC, Maria Eugenia Vega Antolin, y de Ángel Pedraja Terán, Consejero Delegado de SODERCAN | Sociedad para el Desarrollo de Cantabria, quienes dedicaron unas emotivas palabras a los asistentes.
+   </mj-text>      
+      </mj-column> 
+       <mj-column width="49%" css-class="mobile-gap">
+       <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/2138168d-8295-1e78-082d-71617a357ab4.png" padding="0">
+        </mj-image> 
+      </mj-column>
+     <mj-column width="2%">
+      </mj-column> 
+      <mj-column width="49%">
+       <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/ae1a64b7-29a1-ae7a-9cdb-0663b151d200.png" padding="0">
+        </mj-image> 
+      </mj-column>
+     <mj-column width="100%">
+            <mj-text align="left" color="#000000" font-weight="400" font-size="16px" line-height="18px" padding-left="0px" padding-right="0px" padding-top="10px">
+               
+ Fue un privilegio contar con las ponencias de <b> Paulo Jorge Domingues dos Santos,</b> Presidente de la Sociedad Nuclear Española, quien compartió su visión sobre la «Actualidad y futuro del sector nuclear», y de <b> Carlos Oleaga,</b> Director de la Agencia Digital Digidisa, junto a <b>Álvaro Monge Venegas,</b> CEO & CMO de Online Marketing Prime, que abordaron la importancia de la estrategia y la vanguardia digital para afrontar los desafíos de la industria.<br></br>
+
+              La clausura corrió a cargo de <b> Eduardo Arasti,</b> Consejero de Industria del Gobierno de Cantabria, a quien agradecemos su apoyo y participación en esta celebración.<br></br>
+
+La jornada concluyó con un vino español y una comida de celebración, donde el evento terminó en un ambiente más distendido, lleno de reencuentros y recuerdos compartidos.
+   </mj-text>      
+      </mj-column>    
+    </mj-section>
+      <mj-section  padding-left="40px" padding-right="40px" >
+      <mj-column width="100%" background-color=" rgba(76, 167, 219, 0.15)"  border-radius="14px"> >
+        <mj-text align="center" color="#0071b3" font-weight="400" font-size="14px" line-height="18px">
+Gracias a todas las personas que nos acompañaron y, de manera muy especial, a nuestros socios, cuya confianza, compromiso y colaboración han sido fundamentales para hacer crecer este proyecto común.
+   </mj-text>  
+         <mj-text align="center" color="#0071b3" font-weight="700" font-size="18px" line-height="18px">
+<span>¡POR OTROS 10 AÑOS DE CINC!</span>
+   </mj-text>       
+     </mj-column>
+    </mj-section> 
+    
+    <!-- ================= Convenio Santurbán ================= -->
+    <mj-section padding="40px 20px" background-color=" rgba(76, 167, 219, 0.15)">
+      <mj-column width="100%">
+        <mj-text font-weight="800" font-size="18px" color="#0071B4" line-height="100%" padding="0px" align="center">
+ Convenio de colaboración de Santurbán S.A con el CINC <br> </br>
+        </mj-text>
+         <mj-text align="left" color="#000000" font-weight="400" font-size="16px" line-height="18px" padding-left="0px" padding-right="0px">
+               
+ El Clúster de la Industria Nuclear de Cantabria (CINC) y SANTURBAN S.A. han firmado un convenio con el objetivo de establecer una <b> colaboración estratégica para el desarrollo conjunto de actividades de promoción, divulgación y formación especializada en el ámbito tecnológico,</b> en el marco del programa Tech Club del Centro de Iniciativas Empresariales (CIE Santander).<br></br>
+
+El convenio nace del interés compartido de ambas entidades por colaborar en el impulso de la digitalización, la innovación tecnológica, el emprendimiento y el talento en Cantabria, mediante la realización de actividades estratégicas conjuntas.
+Entre las actuaciones previstas se encuentra la cesión de espacios del CIE Santander para el desarrollo de actividades organizadas por el CINC, así como la celebración de al menos una actividad semestral en formato de charla, taller, seminario o mesa redonda, impartida o coordinada por miembros del Clúster.<br></br>
+   </mj-text>  
+          <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/c24d5b0e-1482-9019-3335-f82cc2879c1c.png" padding="0">
+        </mj-image>
+         <mj-text align="left" color="#0071b4" font-weight="400" font-size="16px" line-height="18px" padding-left="0px" padding-right="0px">
+               
+ Las temáticas abordadas podrán incluir cuestiones relacionadas con el sector de la industria nuclear y sus posibilidades, iniciativas Mujer STEM para el fomento del talento femenino y su participación activa en la industria, mantenimiento predictivo mediante inteligencia artificial, ciberseguridad en infraestructuras críticas, automatización de inspecciones y otras materias de interés común alineadas con los objetivos del acuerdo.<br></br>
+
+Con este acuerdo, CINC y SANTURBAN <b>establecen un marco estable de colaboración orientado a fomentar el conocimiento, la innovación y la formación especializada, contribuyendo al fortalecimiento del ecosistema tecnológico y empresarial de Cantabria.</b>
+   </mj-text>  
+      </mj-column>
+    </mj-section>
+    
+     <!-- ================= CAÑAS DE VERANO ================= -->
+      <mj-section padding="40px 20px" padding-bottom="60px" >
+      <mj-column width="100%">
+        <mj-column width="318px" align="center">
+           <mj-text font-weight="800" font-size="20px" color="#000" line-height="100%" padding="0px" align="center">
+El CINC apoya el encuentro “Cañas de Verano WiN Norte” <br> </br>
+        </mj-text>
+        </mj-column>
+       
+        <mj-text align="left" color="#000000" font-weight="400" font-size="16px" line-height="18px" padding-left="0px" padding-right="0px">
+
+El pasado 8 de julio, tuvimos la suerte de acompañar a WiN Norte en el encuentro Cañas de Verano en la Terraza del Campo de Golf de Mataleñas.<br /><br />
+
+El evento fue una excelente oportunidad para compartir <br /> experiencias y conocer de primera mano las iniciativas que WiN Norte está impulsando para los próximos meses.<br /><br />
+
+Durante el encuentro, <b>Amparo Soler,</b> presidenta de <a href="https://linkedin.com/company/win-spain/">Women in Nuclear (WiN) Spain</a>, y <b>Emma Merino Cué</b> presentaron algunas de las actividades previstas, entre ellas la participación en la Noche Europea de los Investigadores; las actividades en la Reunión Anual de la <a href="https://linkedin.com/company/sociedad-nuclear-espanola/">Sociedad Nuclear Española</a>; el programa de mentoring, el desarrollo de talleres STEAM y de otras iniciativas para seguir acercando la tecnología nuclear a la sociedad.<br /><br />
+
+<b>Desde el <a href="https://www.linkedin.com/company/cincantabria/">Clúster Industria Nuclear Cantabria</a> queremos agradecer a WiN Norte la organización de este encuentro y reafirmamos nuestro compromiso con aquellas iniciativas que fomentan la colaboración, la divulgación y el impulso del talento en el sector nuclear.</b>
+
+</mj-text> 
+          <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/7efd1b4a-d159-b2e1-1f21-6c64b30676f0.png" padding="0">
+        </mj-image>
+       
+      </mj-column>
+    </mj-section>
+    
+     <!-- ================= PRÓXIMOS EVENTOS ================= -->
+    <mj-section padding="40px 20px" background-color="#0071b4" border="0">
+      <mj-column width="100%" border="0" padding-bottom="20px">
+         <mj-text font-weight="800" font-size="20px" color="#fff" line-height="100%" padding="0px" align="center">
+           Próximos eventos...
+        </mj-text> 
+      </mj-column>
+       <mj-column width="48%" background-color="#fff" border-radius="10px" css-class="mobile-gap">
+   <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/a06f2954-6a31-0ce8-d814-8dffa4eb9461.png" padding="0px" css-class="width-image-eventos">
+     </mj-image>
+     <mj-text font-weight="700" font-size="12px" color="#000" line-height="100%" align="left" padding-top="36px" padding-left="20px" padding-right="20px">
+         Reunión Anual de la Sociedad Nuclear Española
+     </mj-text>
+          <mj-text font-weight="400" font-size="12px" color="#3c3c3b" line-height="100%"  align="left" padding-top="0px" padding-left="20px" padding-right="20px">
+        Principal encuentro del sector nuclear en España, donde se comparten experiencias entre profesionales.
+     </mj-text>
+      <mj-text font-weight="700" font-size="12px" color="#0071b4" line-height="100%"  align="left" padding-top="40px" padding-left="20px" padding-right="20px">
+        A Coruña<br>
+        5 - 9 de octubre 2026</br>
+     </mj-text>
+          <mj-text font-weight="700" font-size="12px" color="#0071b4" line-height="100%"  align="left" padding-top="40px" padding-left="20px" padding-right="20px">
+      <a href="https://www.reunionanualsne.es/exposicion/" style="color: #0071b4">Saber más</a> 
+     </mj-text>
+     </mj-column> 
+       <mj-column width="4%" >
+     </mj-column> 
+   
+      <mj-column width="48%" background-color="#fff" border-radius="10px">
+   <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/2c1416da-abf1-7396-c1b9-ee6655d4d236.png" padding="0px" css-class="width-image-eventos">
+     </mj-image>
+     <mj-text font-weight="700" font-size="12px" color="#000" line-height="100%" align="left" padding-top="36px" padding-left="20px" padding-right="20px">
+         Big Science Business Forum 2026
+     </mj-text>
+          <mj-text font-weight="400" font-size="12px" color="#3c3c3b" line-height="100%"  align="left" padding-top="0px" padding-left="20px" padding-right="20px">
+       El BSBF es un congreso orientado a los negocios, centrado en la alta tecnología y la innovación.
+     </mj-text>
+      <mj-text font-weight="700" font-size="12px" color="#0071b4" line-height="100%"  align="left" padding-top="50px" padding-left="20px" padding-right="20px">
+       Maastricht <br>
+       27 – 30 de octubre de 2026</br>
+     </mj-text>
+          <mj-text font-weight="700" font-size="12px" color="#0071b4" line-height="100%"  align="left" padding-top="40px" padding-left="20px" padding-right="20px">
+      <a href="https://www.bsbf2026.org/" style="color: #0071b4">Saber más</a> 
+     </mj-text>
+     </mj-column> 
+       <mj-column width="4%">
+     </mj-column> 
+       </mj-section>
+                   
+    <!-- ================= LOGOS 10ANIVERSARIO CINC ================= -->
+    <mj-section>
+      <mj-column>
+        <mj-image padding="0" src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/7673d70e-3f8d-b73c-812e-61bf29a517c5.png">
+        </mj-image>
+      </mj-column>
+    </mj-section>
  
-  <!-- Evento 3 -->
-  <mj-column background-color="#ffffff" border-radius="10px" padding="0 8px" vertical-align="top" width="184px">
-    <mj-image src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/b02ba30c-b396-9838-348c-6cdf8805c7d8.jpg" alt="Evento 3" width="164px" padding="20px 0" />
-    <mj-text font-size="14px" color="#3c3c3b" align="center" padding="0 0 30px">
-      Primer foro de la Industria de la Ciencia en España
-    </mj-text>
-      <mj-spacer height="6px" />
-    <mj-text font-size="14px" font-weight="600" color="#0071b4" align="center">Madrid</mj-text>
-    <mj-text font-size="12px" font-weight="600" color="#0071b4" align="center">3-4 de diciembre 2025</mj-text>
-  </mj-column>
-</mj-section>
-<mj-section background-color="#3c3c3b" padding="20px 0">
-  <mj-column>
-    <mj-button background-color="#ffffff" border-radius="50px" color="#3c3c3b" font-size="16px" font-weight="600" padding="12px 24px"  href="https://www.reunionanualsne.es/">
-      Saber más
-    </mj-button>
-  </mj-column>
-  <mj-column>
-    <mj-button background-color="#ffffff" border-radius="50px" color="#3c3c3b" font-size="16px" font-weight="600" padding="12px 24px" href="https://www.world-nuclear-exhibition.com/en-gb.html?gad_source=1&gad_campaignid=22760648523&gbraid=0AAAAA_fXUbnO2EVvCxkeBOkl3vIUJQaiz&gclid=Cj0KCQjwn8XFBhCxARIsAMyH8BsWR5pr7DQDxx7CZUeV1AWeFRem3gEX9RoVmVK7KIe5Y2nYUOwbPFgaAnYQEALw_wcB#/">
-      Saber más
-    </mj-button>
-  </mj-column>
-  <mj-column>
-    <mj-button background-color="#ffffff" border-radius="50px" color="#3c3c3b" font-size="16px" font-weight="600" padding="12px 24px" href="https://www.bsifs2025.es/" >
-      Saber más
-    </mj-button>
-  </mj-column>
-</mj-section>
-    <!-- ================= ASOCIADOS ================= -->
-   <mj-section background-color="#fff" padding="20px 0">
-  <mj-column>
-    <mj-text font-family="Montserrat, sans-serif" font-weight="800" font-size="20px" color="#0071b3" align="center">
-      ASOCIADOS
-    </mj-text>
-  </mj-column>
-</mj-section>
-
-<!-- Fila 1 -->
-<mj-section background-color="#ffffff" padding="0">
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="88px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/27b781a6-1441-4469-691a-9d4cad77ce7b.jpg" alt="arriaj" href="https://talleresarriaj.com" />
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="91px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/cd72b43c-a41b-0adb-ed8b-9b7019c89532.jpg" alt="atecsol" href="https://atecsol.com" /> 
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="82px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/cd53de5b-4074-84c3-bda4-4b14e856c04b.jpg" alt="tejasa" href="http://www.tejasa.es" /> 
-  </mj-column>
-  <mj-column width="25%">
-    <mj-image width="80px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/2879af38-81c1-6831-d994-ee3d50fddc4d.jpg" alt="tonus" href="https://www.tonuserv.com" /> 
-  </mj-column>
-</mj-section>
-
-<!-- Fila 2 -->
-<mj-section background-color="#ffffff" padding="0">
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="69px" src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/95d1659e-5425-62ff-3479-c10f8f58d87f.jpg" alt="cic" href="https://www.cic.es" /> 
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="87px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/5fa53f40-5011-c61c-653f-f92e713289b9.jpg" alt="ctc" href="https://centrotecnologicoctc.com" /> 
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="81px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/961b7f5d-4074-b9d0-702c-6e51a2324ab6.jpg" alt="ensa" href="https://www.ensa.es" /> 
-  </mj-column>
-  <mj-column width="25%">
-    <mj-image width="85px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/b022b273-6be3-c70c-9ff4-24b997d51f22.png" alt="celsa" href="https://globalsteelwire.com/en/" /> 
-  </mj-column>
-</mj-section>
-
-<!-- Fila 3 -->
-<mj-section background-color="#ffffff" padding="0">
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="56px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/16edcc1c-43fd-ff40-022b-3926537930e0.jpg" alt="fab" href="https://www.fabe-bizdev.com" /> 
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="69px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/de40c362-f74a-25de-c1f8-88678ea913b5.jpg" alt="motusa" href="https://www.motusa.es/es" /> 
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="60px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/e0e27334-4ac2-b418-d3b8-b3fe8c601fbe.jpg" alt="sgs" href="https://www.sgs.com/es-es" />
-  </mj-column>
-  <mj-column width="25%">
-    <mj-image width="90px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/62233014-79cc-55f7-5446-a35eeb56d4e2.jpg" alt="enwesa" href="https://www.enwesa.com" />
-  </mj-column>
-</mj-section>
-
-<!-- Fila 4 -->
-<mj-section background-color="#ffffff" padding="0">
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="77px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/9ee80b3b-276e-8c2e-e90a-c97efbfabb81.jpg" alt="newetsol" href="https://newtesol.com" />
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)" padding-top="15px" >
-    <mj-image width="93px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/2ea9aaad-5b5c-0e72-9fdc-058b2ce38155.jpg" alt="sodercan" href="https://www.sodercan.es"  margin-top="10px" />
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)" padding-top="10px">
-    <mj-image width="103px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/b50e4355-a6a1-3a60-079f-e5421e251bb3.jpg" alt="veringer" href="https://veringer.com" />
-  </mj-column>
-  <mj-column width="25%" padding-top="10px">
-    <mj-image width="77px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/e11e178e-3e60-39ff-8d5d-f4343ee72fd7.jpg" alt="ingecid" href="https://ingecid.es" />
-  </mj-column>
-</mj-section>
-
-<!-- Fila 5 -->
-<mj-section background-color="#ffffff" padding="0 0 20px">
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="85px" src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/b4d412ef-bfc1-d92e-f064-3f5a05f40c94.jpg" alt="seys" href="https://www.seysmedioambiente.com" />
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="52px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/db7c3c4a-e40f-f216-014d-e263803cdcd2.jpg" alt="uc" href="https://web.unican.es" />
-  </mj-column>
-  <mj-column width="25%" border-right="1px solid rgba(76,167,219,0.15)">
-    <mj-image width="54px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/508128ff-72d7-0aef-d2a8-3068219a34fc.jpg" alt="awge" href="https://awgetechnologies.eu" />
-  </mj-column>
-  <mj-column width="25%">
-    <mj-image width="81px"src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/a6496b61-fe8c-0ebe-5b04-b0eb1082ddd9.png" alt="reinosa" href="https://reinosafc.com/" />
-  </mj-column>
-</mj-section>
-
     <!-- ================= FOOTER ================= -->
   <mj-section background-color="#3C3C3B" padding="20px">
   <mj-column>
@@ -311,6 +356,7 @@
         </td>
       </tr>
     </mj-table>
+
 
     <!-- logo debajo -->
     <mj-image
