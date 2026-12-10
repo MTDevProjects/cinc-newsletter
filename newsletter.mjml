@@ -6,7 +6,7 @@
     <mj-font name="Montserrat" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" />
     <mj-style>
   a {
-    color: #0071b4 !important;
+    color: #0071b3 !important;
     text-decoration: underline;
   }
        @media only screen and (max-width: 480px) {
@@ -35,16 +35,16 @@
   </mj-head>
  
 
-  <mj-body width="600px" background-color="#f2f5f7">
+  <mj-body width="600px" background-color="#f2f6fa">
 
-    <!-- ================= HERO DICIEMBRE 2026 ================= -->
+    <!-- Cabecera -->
     <mj-section
       background-color="#06577f"
-      background-url="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/dd0286d9-ca3c-1d55-2e36-8cca1f978caa.png"
+      background-url="assets/cabecera-diciembre.jpg"
       background-size="cover"
-      background-position="center center"
+      background-position-x="center" background-position-y="center"
       background-repeat="no-repeat"
-      padding="28px 40px 58px">
+      padding="28px 40px 56px">
 
       <mj-column>
         <mj-image
@@ -55,16 +55,16 @@
           alt="Clúster de la Industria Nuclear de Cantabria"
         />
 
-        <mj-spacer height="60px" />
+        <mj-spacer height="64px" />
 
         <mj-text
           font-size="11px"
           font-weight="800"
-          letter-spacing="2px"
+          letter-spacing="1.6px"
           color="#ffffff"
-          padding="0 0 20px">
+          padding="0 0 16px">
 
-          <span style="display:inline-block;border:1px solid #ffffff;border-radius:20px;padding:5px 14px;">
+          <span style="display:inline-block;border:1px solid rgba(255,255,255,0.7);border-radius:20px;padding:6px 14px;">
             NEWSLETTER · DICIEMBRE 2026
           </span>
 
@@ -75,7 +75,7 @@
           font-weight="800"
           line-height="40px"
           color="#ffffff"
-          padding="0 0 16px">
+          padding="0 0 14px">
 
           Así cerramos<br/>
           nuestro 10º aniversario
@@ -95,7 +95,7 @@
       </mj-column>
     </mj-section>
 
-    <!-- ================= 52 REUNION ANUAL SNE ================= -->
+    <!-- Reunión anual SNE -->
 
     <mj-wrapper padding="24px 20px 0">
 
@@ -105,13 +105,13 @@
 
         <mj-column>
           <mj-text font-size="24px" font-weight="800"
-            line-height="30px" color="#202832"
+            line-height="30px" color="#222831"
             padding="0 0 18px">
             52ª Reunión Anual de la Sociedad Nuclear Española
           </mj-text>
 
           <mj-text font-size="15px" line-height="24px"
-            color="#202832" padding="0">
+            color="#222831" padding="0">
             La 52ª Reunión Anual de la Sociedad Nuclear Española volvió a consolidarse como un punto de encuentro de referencia para el sector nuclear.
             <br/><br/>
             Con <strong>más de 700 congresistas y más de 250 ponencias</strong>, esta edición ofreció una excelente oportunidad para compartir conocimientos, intercambiar experiencias y reflexionar sobre los retos y oportunidades que marcarán el presente y el futuro de nuestro sector.
@@ -124,7 +124,7 @@
         <mj-column>
           <mj-image src="assets/sne-01.jpg"
             alt="Representantes del CINC en la Reunión Anual de la SNE"
-            border-radius="12px" padding="0"/>
+            border-radius="14px" padding="0"/>
         </mj-column>
       </mj-section>
 
@@ -135,24 +135,24 @@
           <mj-table padding="0" cellpadding="0" cellspacing="0"
             width="100%">
             <tr>
-              <td width="49%" bgcolor="#e1edf6"
+              <td width="49%" bgcolor="#e5f0f8"
                 style="border-radius:12px;padding:18px;">
-                <span style="font-size:28px;font-weight:800;color:#0071b4;line-height:34px;">
+                <span style="font-size:28px;font-weight:800;color:#0071b3;line-height:34px;">
                   +700
                 </span>
                 <br/>
-                <span style="font-size:13px;font-weight:bold;color:#004567;">
+                <span style="font-size:13px;font-weight:bold;color:#083e5c;">
                   congresistas
                 </span>
               </td>
               <td width="2%">&nbsp;</td>
-              <td width="49%" bgcolor="#e1edf6"
+              <td width="49%" bgcolor="#e5f0f8"
                 style="border-radius:12px;padding:18px;">
-                <span style="font-size:28px;font-weight:800;color:#0071b4;line-height:34px;">
+                <span style="font-size:28px;font-weight:800;color:#0071b3;line-height:34px;">
                   +250
                 </span>
                 <br/>
-                <span style="font-size:13px;font-weight:bold;color:#004567;">
+                <span style="font-size:13px;font-weight:bold;color:#083e5c;">
                   ponencias
                 </span>
               </td>
@@ -167,7 +167,7 @@
         <mj-column>
 
           <mj-text font-size="15px" line-height="24px"
-            color="#202832" padding="0">
+            color="#222831" padding="0">
 
             Durante las jornadas se abordaron temas de actualidad como la aplicación de la inteligencia artificial a la tecnología nuclear, los avances en protonterapia, el desmantelamiento de instalaciones, la gestión del combustible nuclear y el papel de la energía nuclear en la estabilidad y la seguridad del sistema eléctrico. El programa también incluyó actividades de divulgación científica dirigidas a estudiantes y al público general.
 
@@ -189,7 +189,7 @@
         <mj-column>
           <mj-image src="assets/sne-02.jpg"
             alt="Fotografía de grupo en el stand del CINC"
-            border-radius="12px" padding="0"/>
+            border-radius="14px" padding="0"/>
         </mj-column>
       </mj-section>
 
@@ -200,10 +200,10 @@
 
           <mj-text padding="0"
             font-size="15px" line-height="24px"
-            color="#004567" font-weight="700">
+            color="#083e5c" font-weight="700">
 
-            <div style="background-color:#e1edf6;border-radius:12px;padding:18px;">
-              <div style="border-left:4px solid #0071b4;padding-left:14px;">
+            <div style="background-color:#e5f0f8;border-radius:12px;padding:18px;">
+              <div style="border-left:4px solid #0071b3;padding-left:14px;">
                 ¡Nos vemos el próximo año en Tarragona, en la 53ª Reunión Anual de la Sociedad Nuclear Española!
               </div>
             </div>
@@ -215,33 +215,33 @@
 
     </mj-wrapper>
 
-    <!-- ================= BIG SCIENCE BUSINESS FORUM ================= -->
+    <!-- Big Science Business Forum -->
 <mj-wrapper padding="20px 20px 0">
-<mj-section background-color="#ffffff" padding="32px 28px 0" border-radius="20px 20px 0 0"><mj-column><mj-text font-size="24px" line-height="30px" color="#202832" padding="0 0 16px" font-weight="800">Big Science Business Forum 2026</mj-text></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column width="56%" vertical-align="top"><mj-text font-size="15px" line-height="24px" color="#202832" padding="0 16px 16px 0" >Maastricht (Países Bajos) acogió la cuarta edición del Big Science Business Forum (BSBF), en la que el CINC estuvo presente dentro del <strong>Pabellón Español</strong>, coordinado por el CDTI Innovación.<br/><br/>Esta edición volvió a confirmar el crecimiento del evento, con <strong>más de 1.200 participantes internacionales</strong> y una destacada participación española.</mj-text></mj-column><mj-column width="44%" vertical-align="top"><mj-image src="assets/bsbf-01.jpg" alt="Participantes en el stand del CINC durante el Big Science Business Forum" border-radius="12px" padding="0 0 18px" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px 32px" border-radius="0 0 20px 20px"><mj-column><mj-text font-size="15px" line-height="24px" color="#202832" padding="0 0 16px" >Este encuentro internacional reúne a empresas, organismos científicos e infraestructuras de investigación para fomentar la colaboración entre ciencia e industria y dar a conocer las oportunidades de negocio y contratación en el ámbito de la alta tecnología.<br/><br/>La participación en este foro permitió al clúster mantener el contacto con el mercado de la Big Science, conocer sus necesidades tecnológicas y seguir de cerca las oportunidades que ofrecen los grandes proyectos e infraestructuras científicas europeas.</mj-text><mj-image src="assets/bsbf-02.jpg" alt="Representantes del CINC en el Pabellón Español del BSBF" border-radius="12px" padding="0 0 18px" /><mj-text font-size="15px" line-height="24px" color="#083e5c" padding="0" ><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#e5f0f8;border-radius:12px;"><tr><td style="padding:16px 18px;border-left:4px solid #0071b4;">Agradecemos especialmente al <strong>CDTI</strong> su excelente labor en la organización y coordinación del pabellón español, facilitando la visibilidad y el posicionamiento de nuestra industria en el ámbito internacional.</td></tr></table></mj-text></mj-column></mj-section>
+<mj-section background-color="#ffffff" padding="32px 28px 0" border-radius="20px 20px 0 0"><mj-column><mj-text font-size="24px" line-height="30px" color="#222831" padding="0 0 16px" font-weight="800">Big Science Business Forum 2026</mj-text></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column width="56%" vertical-align="top"><mj-text font-size="15px" line-height="24px" color="#222831" padding="0 16px 16px 0" >Maastricht (Países Bajos) acogió la cuarta edición del Big Science Business Forum (BSBF), en la que el CINC estuvo presente dentro del <strong>Pabellón Español</strong>, coordinado por el CDTI Innovación.<br/><br/>Esta edición volvió a confirmar el crecimiento del evento, con <strong>más de 1.200 participantes internacionales</strong> y una destacada participación española.</mj-text></mj-column><mj-column width="44%" vertical-align="top"><mj-image src="assets/bsbf-01.jpg" alt="Participantes en el stand del CINC durante el Big Science Business Forum" border-radius="12px" padding="0 0 18px" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px 32px" border-radius="0 0 20px 20px"><mj-column><mj-text font-size="15px" line-height="24px" color="#222831" padding="0 0 16px" >Este encuentro internacional reúne a empresas, organismos científicos e infraestructuras de investigación para fomentar la colaboración entre ciencia e industria y dar a conocer las oportunidades de negocio y contratación en el ámbito de la alta tecnología.<br/><br/>La participación en este foro permitió al clúster mantener el contacto con el mercado de la Big Science, conocer sus necesidades tecnológicas y seguir de cerca las oportunidades que ofrecen los grandes proyectos e infraestructuras científicas europeas.</mj-text><mj-image src="assets/bsbf-02.jpg" alt="Representantes del CINC en el Pabellón Español del BSBF" border-radius="12px" padding="0 0 18px" /><mj-text font-size="15px" line-height="24px" color="#083e5c" padding="0" ><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#e5f0f8;border-radius:12px;"><tr><td style="padding:16px 18px;border-left:4px solid #0071b3;">Agradecemos especialmente al <strong>CDTI</strong> su excelente labor en la organización y coordinación del pabellón español, facilitando la visibilidad y el posicionamiento de nuestra industria en el ámbito internacional.</td></tr></table></mj-text></mj-column></mj-section>
 </mj-wrapper>
 
-<!-- ================= STAND VIRTUAL ================= -->
+<!-- Stand virtual -->
 <mj-wrapper padding="20px 20px 0">
-<mj-section background-color="#08496b" padding="32px 28px" border-radius="20px"><mj-column><mj-text font-size="24px" line-height="30px" color="#ffffff" padding="0 0 16px" font-weight="800">Descubre el stand virtual del CINC</mj-text><mj-text font-size="15px" line-height="24px" color="#ffffff" padding="0 0 16px" ><strong>Nuestra carta de presentación al mundo</strong> y un escaparate digital de las empresas que forman parte de nuestra red. Un espacio para conocer a nuestros socios, descubrir sus capacidades y acercarse a la diversidad de actividades y servicios que ofrece el tejido industrial nuclear de Cantabria.</mj-text><mj-image src="assets/stand-virtual.jpg" alt="Vista del stand virtual del CINC" border-radius="12px" padding="0 0 18px" /><mj-button href="https://www.standvirtual.cincantabria.es/" align="left" background-color="#ffffff" color="#0071b4" border-radius="24px" font-size="14px" font-weight="800" padding="0" inner-padding="14px 24px">Visitar el stand virtual →</mj-button></mj-column></mj-section>
+<mj-section background-color="#083e5c" background-url="assets/stand-gradient.png" background-size="cover" background-repeat="no-repeat" padding="32px 28px" border-radius="20px"><mj-column><mj-text font-size="24px" line-height="30px" color="#ffffff" padding="0 0 18px" font-weight="800">Descubre el stand virtual del CINC</mj-text><mj-text font-size="15px" line-height="24px" color="#ffffff" padding="0 0 18px" ><strong>Nuestra carta de presentación al mundo</strong> y un escaparate digital de las empresas que forman parte de nuestra red. Un espacio para conocer a nuestros socios, descubrir sus capacidades y acercarse a la diversidad de actividades y servicios que ofrece el tejido industrial nuclear de Cantabria.</mj-text><mj-image src="assets/stand-virtual.jpg" alt="Vista del stand virtual del CINC" border-radius="14px" padding="0 0 18px" /><mj-button href="https://www.standvirtual.cincantabria.es/" align="left" background-color="#ffffff" color="#0071b3" border-radius="40px" font-size="14px" font-weight="800" padding="0" inner-padding="14px 26px">Visitar el stand virtual →</mj-button></mj-column></mj-section>
 </mj-wrapper>
 
-<!-- ================= DECIMO ANIVERSARIO ================= -->
+<!-- 10º aniversario -->
 <mj-wrapper padding="20px 20px 0">
-<mj-section background-color="#ffffff" padding="32px 28px" border-radius="20px"><mj-column><mj-text font-size="24px" line-height="30px" color="#202832" padding="0 0 16px" font-weight="800">Diez años de compromiso con el progreso tecnológico de Cantabria</mj-text><mj-image src="assets/aniversario.jpg" alt="Décimo aniversario del CINC y logotipos de las empresas asociadas" border-radius="12px" padding="0 0 18px" /><mj-text font-size="15px" line-height="24px" color="#202832" padding="0 0 16px" >Cerramos este año tan especial en el que hemos conmemorado el <strong>10º aniversario</strong> del Clúster de la Industria Nuclear de Cantabria. Al echar la vista atrás tras esta primera década de trayectoria, nuestro mayor orgullo es comprobar <strong>todo lo que hemos construido juntos.</strong><br/><br/>Nada de este camino habría sido posible sin el impulso, la confianza y el compromiso constante de todos nuestros socios, empresas, centros tecnológicos e instituciones que día a día posicionáis a la industria nuclear cántabra como un referente de excelencia e innovación.</mj-text><mj-text font-size="15px" line-height="24px" color="#083e5c" padding="0" ><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#e5f0f8;border-radius:12px;"><tr><td style="padding:16px 18px;border-left:4px solid #0071b4;">Gracias por acompañarnos durante estos diez años <strong>conectando talento, industria y futuro.</strong> Despedimos este año de aniversario con la satisfacción del trabajo compartido y encaramos la próxima década con la misma ilusión del primer día, convencidos de que seguiremos sumando sinergias y superando nuevos retos juntos para impulsar el desarrollo tecnológico de nuestra región.</td></tr></table></mj-text></mj-column></mj-section>
+<mj-section background-color="#ffffff" padding="32px 28px" border-radius="20px"><mj-column><mj-text font-size="24px" line-height="30px" color="#222831" padding="0 0 16px" font-weight="800">Diez años de compromiso con el progreso tecnológico de Cantabria</mj-text><mj-image src="assets/aniversario.jpg" alt="Décimo aniversario del CINC y logotipos de las empresas asociadas" border-radius="12px" padding="0 0 18px" /><mj-text font-size="15px" line-height="24px" color="#222831" padding="0 0 16px" >Cerramos este año tan especial en el que hemos conmemorado el <strong>10º aniversario</strong> del Clúster de la Industria Nuclear de Cantabria. Al echar la vista atrás tras esta primera década de trayectoria, nuestro mayor orgullo es comprobar <strong>todo lo que hemos construido juntos.</strong><br/><br/>Nada de este camino habría sido posible sin el impulso, la confianza y el compromiso constante de todos nuestros socios, empresas, centros tecnológicos e instituciones que día a día posicionáis a la industria nuclear cántabra como un referente de excelencia e innovación.</mj-text><mj-text font-size="15px" line-height="24px" color="#083e5c" padding="0" ><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#e5f0f8;border-radius:12px;"><tr><td style="padding:16px 18px;border-left:4px solid #0071b3;">Gracias por acompañarnos durante estos diez años <strong>conectando talento, industria y futuro.</strong> Despedimos este año de aniversario con la satisfacción del trabajo compartido y encaramos la próxima década con la misma ilusión del primer día, convencidos de que seguiremos sumando sinergias y superando nuevos retos juntos para impulsar el desarrollo tecnológico de nuestra región.</td></tr></table></mj-text></mj-column></mj-section>
 </mj-wrapper>
 
-<!-- ================= AGENDA 2027 ================= -->
+<!-- Agenda 2027 -->
 <mj-wrapper padding="20px 20px 0">
-<mj-section background-color="#ffffff" padding="28px 28px 0" border-radius="20px 20px 0 0"><mj-column><mj-text font-size="11px" line-height="16px" font-weight="800" letter-spacing="1px" color="#0071b4" padding="0 0 8px">AGENDA 2027</mj-text><mj-text font-size="24px" line-height="30px" color="#202832" padding="0 0 16px" font-weight="800">En 2027 nos vemos en…</mj-text></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 16px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-ibf.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b4;">14 – 16 ABRIL 2027</span><br/><strong style="font-size:15px;color:#202832;">ITER Business Forum IBF/27</strong><br/><span style="font-size:13px;color:#505d69;">Mandelieu-la-Napoule, Centre Expo Congrès (Francia)</span><br/><a href="https://www.iterbusinessforum.com/" style="font-size:13px;font-weight:800;color:#0071b4;">Más información →</a></td></tr></mj-table></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column><mj-divider border-color="#d9e3eb" border-width="1px" padding="0" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 16px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-sne.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b4;">PRÓXIMAMENTE</span><br/><strong style="font-size:15px;color:#202832;">53ª Reunión Anual de la SNE</strong><br/><span style="font-size:13px;color:#505d69;">Tarragona</span><br/><a href="https://www.reunionanualsne.es/" style="font-size:13px;font-weight:800;color:#0071b4;">Más información →</a></td></tr></mj-table></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column><mj-divider border-color="#d9e3eb" border-width="1px" padding="0" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 16px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-bsifs.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b4;">23 – 24 NOVIEMBRE 2027</span><br/><strong style="font-size:15px;color:#202832;">Big Science Industry Forum Spain 2027</strong><br/><span style="font-size:13px;color:#505d69;">IFEMA, Madrid</span><br/><a href="https://www.induciencia.es/eventos/big-science-industry-forum-spain-2027-bsifs2027/" style="font-size:13px;font-weight:800;color:#0071b4;">Más información →</a></td></tr></mj-table></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column><mj-divider border-color="#d9e3eb" border-width="1px" padding="0" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 30px" border-radius="0 0 20px 20px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-wne.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b4;">7 – 9 DICIEMBRE 2027</span><br/><strong style="font-size:15px;color:#202832;">World Nuclear Exhibition (WNE) 2027</strong><br/><span style="font-size:13px;color:#505d69;">Parc des Expositions – Villepinte (París)</span><br/><a href="https://www.world-nuclear-exhibition.com/en-gb.html" style="font-size:13px;font-weight:800;color:#0071b4;">Más información →</a></td></tr></mj-table></mj-column></mj-section>
+<mj-section background-color="#ffffff" padding="28px 28px 0" border-radius="20px 20px 0 0"><mj-column><mj-text font-size="11px" line-height="16px" font-weight="800" letter-spacing="1px" color="#0071b3" padding="0 0 8px">AGENDA 2027</mj-text><mj-text font-size="24px" line-height="30px" color="#222831" padding="0 0 16px" font-weight="800">En 2027 nos vemos en…</mj-text></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 16px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-ibf.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b3;">14 – 16 ABRIL 2027</span><br/><strong style="font-size:15px;color:#222831;">ITER Business Forum IBF/27</strong><br/><span style="font-size:13px;color:#505d69;">Mandelieu-la-Napoule, Centre Expo Congrès (Francia)</span><br/><a href="https://www.iterbusinessforum.com/" style="font-size:13px;font-weight:800;color:#0071b3;">Más información →</a></td></tr></mj-table></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column><mj-divider border-color="#d9e3eb" border-width="1px" padding="0" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 16px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-sne.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b3;">PRÓXIMAMENTE</span><br/><strong style="font-size:15px;color:#222831;">53ª Reunión Anual de la SNE</strong><br/><span style="font-size:13px;color:#505d69;">Tarragona</span><br/><a href="https://www.reunionanualsne.es/" style="font-size:13px;font-weight:800;color:#0071b3;">Más información →</a></td></tr></mj-table></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column><mj-divider border-color="#d9e3eb" border-width="1px" padding="0" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 16px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-bsifs.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b3;">23 – 24 NOVIEMBRE 2027</span><br/><strong style="font-size:15px;color:#222831;">Big Science Industry Forum Spain 2027</strong><br/><span style="font-size:13px;color:#505d69;">IFEMA, Madrid</span><br/><a href="https://www.induciencia.es/eventos/big-science-industry-forum-spain-2027-bsifs2027/" style="font-size:13px;font-weight:800;color:#0071b3;">Más información →</a></td></tr></mj-table></mj-column></mj-section><mj-section background-color="#ffffff" padding="0 28px"><mj-column><mj-divider border-color="#d9e3eb" border-width="1px" padding="0" /></mj-column></mj-section><mj-section background-color="#ffffff" padding="16px 28px 30px" border-radius="0 0 20px 20px"><mj-column><mj-table padding="0" width="100%" cellpadding="0" cellspacing="0"><tr><td width="24%" valign="middle" style="padding-right:14px;"><img src="assets/agenda-wne.jpg" alt="" width="84" style="display:block;width:100%;max-width:84px;height:auto;border:1px solid #d9e3eb;border-radius:9px;" /></td><td valign="middle" style="font-family:Montserrat,Arial,sans-serif;line-height:20px;"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0071b3;">7 – 9 DICIEMBRE 2027</span><br/><strong style="font-size:15px;color:#222831;">World Nuclear Exhibition (WNE) 2027</strong><br/><span style="font-size:13px;color:#505d69;">Parc des Expositions – Villepinte (París)</span><br/><a href="https://www.world-nuclear-exhibition.com/en-gb.html" style="font-size:13px;font-weight:800;color:#0071b3;">Más información →</a></td></tr></mj-table></mj-column></mj-section>
 </mj-wrapper>
 
-<!-- ================= NAVIDAD ================= -->
+<!-- Navidad -->
 <mj-wrapper padding="20px 20px 0">
-<mj-section background-color="#ffffff" padding="24px 28px 32px" border-radius="20px"><mj-column><mj-image src="assets/navidad.jpg" alt="Ilustración navideña del CINC con un árbol de Navidad junto al mar" border-radius="12px" padding="0 0 18px" /><mj-text font-size="24px" line-height="30px" color="#0071b4" padding="0 0 12px" align="center" font-weight="800">¡Felices Fiestas!</mj-text><mj-text font-size="15px" line-height="24px" color="#202832" padding="0" align="center">Desde el Clúster de la Industria Nuclear de Cantabria queremos desearos una Feliz Navidad y un próspero 2027, lleno de nuevos proyectos, ilusión y oportunidades.</mj-text></mj-column></mj-section>
+<mj-section background-color="#ffffff" padding="24px 28px 32px" border-radius="20px"><mj-column><mj-image src="assets/navidad.jpg" alt="Ilustración navideña del CINC con un árbol de Navidad junto al mar" border-radius="12px" padding="0 0 18px" /><mj-text font-size="24px" line-height="30px" color="#0071b3" padding="0 0 12px" align="center" font-weight="800">¡Felices Fiestas!</mj-text><mj-text font-size="15px" line-height="24px" color="#222831" padding="0" align="center">Desde el Clúster de la Industria Nuclear de Cantabria queremos desearos una Feliz Navidad y un próspero 2027, lleno de nuevos proyectos, ilusión y oportunidades.</mj-text></mj-column></mj-section>
 </mj-wrapper>
 <mj-section padding="0"><mj-column><mj-spacer height="32px" padding="0" /></mj-column></mj-section>
 
-    <!-- ================= FOOTER ================= -->
+    <!-- Footer -->
   <mj-section background-color="#3C3C3B" padding="20px">
   <mj-column>
 
@@ -249,7 +249,7 @@
       ¡Síguenos en redes!
     </mj-text>
 
-    <!-- tabla centrada con 2 iconos -->
+    
     <mj-table align="center" cellpadding="0" cellspacing="0">
       <tr>
         <td align="right" style="padding-right:10px;">
@@ -268,7 +268,7 @@
     </mj-table>
 
 
-    <!-- logo debajo -->
+    
     <mj-image
       src="https://mcusercontent.com/ba7c4b0db050927bf75d0a594/images/0a0d65bc-8377-452d-fbc1-ce4966bfc598.png"
       width="99px"
